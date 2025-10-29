@@ -1,0 +1,13 @@
+framework:
+    secret: '%env(APP_SECRET)%'
+
+    session: true
+
+    # Uncomment if you want to enable these:
+    # esi: true
+    # fragments: true
+
+    router:
+        default_uri: '%env(DEFAULT_URI)%'
+        
+    # other framework config options here...
